@@ -1,0 +1,313 @@
+/* ════════════════════════════════════════
+   🎨 REELFLUX® — DESIGN SYSTEM VARIABLES
+   ════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+:root {
+  /* ── Colors — Dark Luxury Purple Cinematic Palette ── */
+  --bg: #120012;
+  --bg-secondary: #2B0030;
+  --bg-card: rgba(138, 0, 168, 0.06);
+  --bg-card-hover: rgba(138, 0, 168, 0.12);
+
+  --primary: #8A00A8;
+  --primary-2: #5B006E;
+  --purple: #8A00A8;
+  --cyan: #22d3ee;
+  --rose: #fb7185;
+  --green: #4ade80;
+
+  --white: #F5F5F5;
+  --gray-100: #F5F5F5;
+  --gray-400: #BEBEBE;
+  --gray-600: #888888;
+
+  --border: rgba(138, 0, 168, 0.18);
+  --border-hover: rgba(138, 0, 168, 0.40);
+
+  /* ── Gradients ── */
+  --grad-primary: linear-gradient(135deg, #8A00A8 0%, #5B006E 100%);
+  --grad-purple: linear-gradient(135deg, #8A00A8 0%, #2B0030 100%);
+  --grad-text: linear-gradient(135deg, #8A00A8, #c040e8, #fb7185);
+  --grad-bg:
+    radial-gradient(ellipse at 20% 10%, rgba(138, 0, 168, 0.18) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 80%, rgba(91, 0, 110, 0.14) 0%, transparent 50%),
+    linear-gradient(180deg, #120012 0%, #0a000c 100%);
+
+  /* ── Typography ── */
+  --font-heading: 'Archivo Black', sans-serif;
+  --font-secondary: 'Poppins', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* ── Spacing scale
+        Reduced across the board to eliminate excess whitespace
+        while preserving breathing room between sections.
+     ── */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 10px;
+  /* was 12px */
+  --space-4: 14px;
+  /* was 16px */
+  --space-5: 18px;
+  /* was 20px */
+  --space-6: 22px;
+  /* was 24px */
+  --space-8: 28px;
+  /* was 32px */
+  --space-10: 36px;
+  /* was 40px */
+  --space-12: 44px;
+  /* was 48px */
+  --space-16: 56px;
+  /* was 64px */
+  --space-20: 68px;
+  /* was 80px */
+  --space-24: 80px;
+  /* was 96px  — used for section padding */
+  --space-32: 104px;
+  /* was 128px */
+
+  /* ── Border Radius ── */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  /* was 14px */
+  --radius-lg: 20px;
+  /* was 22px */
+  --radius-xl: 28px;
+  /* was 32px */
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.38);
+  --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 18px 52px rgba(0, 0, 0, 0.58);
+  --shadow-glow: 0 0 32px rgba(138, 0, 168, 0.35);
+  --shadow-card: 0 1px 1px rgba(138, 0, 168, 0.06) inset,
+    0 16px 36px rgba(0, 0, 0, 0.38);
+
+  /* ── Transitions ── */
+  --ease-fast: 0.14s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-med: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-slow: 0.48s cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-spring: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Z-index ── */
+  --z-base: 1;
+  --z-card: 10;
+  --z-header: 100;
+  --z-overlay: 200;
+  --z-modal: 300;
+  --z-cursor: 9999;
+  --z-loader: 10000;
+
+  /* ── Form-specific tokens (new) ── */
+  --input-height: 38px;
+  --input-padding: 9px 13px;
+  --input-radius: 9px;
+  --input-bg: rgba(138, 0, 168, 0.06);
+  --input-bg-focus: rgba(138, 0, 168, 0.10);
+  --input-border: rgba(138, 0, 168, 0.18);
+  --input-border-focus: rgba(138, 0, 168, 0.65);
+  --input-ring: 0 0 0 3px rgba(138, 0, 168, 0.15);
+  --input-font-size: 0.875rem;
+  --label-font-size: 0.76rem;
+}
+
+
+/* ════════════════════════════════════════
+   🔄 RESET & BASE
+   ════════════════════════════════════════ */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(circle at 50% 0%, rgba(138, 0, 168, 0.10) 0%, transparent 65%),
+    radial-gradient(circle at 90% 90%, rgba(91, 0, 110, 0.08) 0%, transparent 55%),
+    linear-gradient(rgba(138, 0, 168, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(138, 0, 168, 0.025) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 50px 50px, 50px 50px;
+  background-position: center top, center bottom, center center, center center;
+  background-attachment: fixed;
+  color: var(--white);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* Native input / select reset */
+input,
+select,
+textarea {
+  font-family: var(--font-secondary);
+  font-size: var(--input-font-size);
+  color: var(--white);
+  background: var(--input-bg);
+  border: 1px solid var(--input-border);
+  border-radius: var(--input-radius);
+  outline: none;
+  -webkit-appearance: none;
+  appearance: none;
+  transition:
+    border-color var(--ease-fast),
+    background var(--ease-fast),
+    box-shadow var(--ease-fast);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--input-border-focus);
+  background: var(--input-bg-focus);
+  box-shadow: var(--input-ring);
+}
+
+/* ════════════════════════════════════════
+   🧱 LAYOUT HELPERS
+   ════════════════════════════════════════ */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Section padding — compact but breathing */
+section {
+  padding: 64px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Tighter inner sections */
+.section-inner {
+  padding: 32px 0;
+}
+
+/* Flex & grid micro-utilities */
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.gap-1 {
+  gap: var(--space-1);
+}
+
+.gap-2 {
+  gap: var(--space-2);
+}
+
+.gap-3 {
+  gap: var(--space-3);
+}
+
+.gap-4 {
+  gap: var(--space-4);
+}
+
+.gap-6 {
+  gap: var(--space-6);
+}
+
+.gap-8 {
+  gap: var(--space-8);
+}
+
+/* Text utilities */
+.text-primary {
+  color: var(--primary);
+}
+
+.text-muted {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.text-sm {
+  font-size: 0.85rem;
+}
+
+.text-xs {
+  font-size: 0.75rem;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.uppercase {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.truncate {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+/* Visibility */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
